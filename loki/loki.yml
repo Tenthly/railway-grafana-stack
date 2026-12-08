@@ -36,3 +36,6 @@ compactor:
 limits_config:
   retention_period: 744h
   deletion_mode: disabled
+
+analytics:
+  reporting_enabled: false
