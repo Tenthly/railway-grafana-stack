@@ -110,6 +110,8 @@ This template deploys four interconnected services:
 
 All services are deployed using official Docker images and configured to work together seamlessly.
 
+Grafana, Loki, and Tempo send anonymous usage reports to Grafana Labs by default. This template turns those reports off in `grafana/dockerfile`, `loki/loki.yml`, and `tempo/tempo.yml`.
+
 ## Connecting Your Applications
 
 ### Using [Locomotive](https://railway.com/template/jP9r-f) for Loki

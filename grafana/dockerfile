@@ -2,5 +2,8 @@ ARG VERSION=11.5.2
 
 FROM grafana/grafana-oss:${VERSION}
 
+# do not send anonymous usage reports to Grafana Labs
+ENV GF_ANALYTICS_REPORTING_ENABLED=false
+
 # copy the datasources and dashboards
 COPY grafana/datasources /etc/grafana/provisioning/datasources
